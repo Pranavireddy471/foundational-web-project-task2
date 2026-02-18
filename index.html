@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSpace | Intermediate Task</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-terminal"></i> DevSpace</div>
+        <ul class="nav-links">
+            <li><a href="#todo">Tasks</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="grid-container">
+        
+        <section id="todo" class="card">
+            <h2><i class="fas fa-list-check"></i> Task Manager</h2>
+            <p>Manage your objectives dynamically.</p>
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="What needs to be done?">
+                <button id="addBtn">Add Task</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section id="contact" class="card">
+            <h2><i class="fas fa-paper-plane"></i> Contact Support</h2>
+            <p>Send a message</p>
+            
+            <form action="https://formspree.io/f/xvzbqrwp" method="POST" id="contactForm" novalidate>
+                <div class="form-field">
+                    <label>Name</label>
+                    <input type="text" name="name" id="userName" placeholder="Your Name">
+                    <span class="error" id="nameError"></span>
+                </div>
+                <div class="form-field">
+                    <label>Email Address</label>
+                    <input type="email" name="email" id="userEmail" placeholder="email@example.com">
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="form-field">
+                    <label>Message</label>
+                    <textarea name="message" id="userMsg" rows="4" placeholder="Write something..."></textarea>
+                    <span class="error" id="msgError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Send Message <i class="fas fa-arrow-right"></i></button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

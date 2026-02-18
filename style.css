@@ -1,0 +1,80 @@
+:root {
+    --primary: #6366f1;
+    --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+/* Nav: Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    background: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+
+/* Grid: Responsive Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 50px 10%;
+}
+
+/* Media Query for Mobile (Objective 3) */
+@media (max-width: 850px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Form Styling (Objective 1) */
+.form-field { margin-bottom: 15px; }
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+input:focus { border-color: var(--primary); outline: none; }
+
+.submit-btn, #addBtn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.submit-btn:hover { background: #4f46e5; transform: translateY(-2px); }
+
+.error { color: #ef4444; font-size: 0.75rem; display: block; margin-top: 5px; }
