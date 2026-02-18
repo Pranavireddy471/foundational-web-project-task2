@@ -1,0 +1,42 @@
+DevSpace: Intermediate Web Dashboard
+A responsive web application featuring dynamic task management and a validated contact system, built to demonstrate intermediate proficiency in HTML5, CSS3 (Grid/Flexbox), and JavaScript (DOM Manipulation).
+
+🚀 Objectives Met
+This project successfully fulfills the following four development steps:
+
+1. Contact Form Implementation
+Built a structured form using various HTML5 input types, including text, email, and textarea.
+
+Integrated the form with Formspree to route submissions directly to jonnadapranavireddy6@gmail.com.
+
+2. JavaScript Form Validation
+Implemented custom JavaScript logic to verify required fields.
+
+Added Regex-based email validation to ensure correct data formatting before submission.
+
+Included real-time error messages for immediate user feedback.
+
+3. Responsive Layout (Flexbox & CSS Grid)
+Flexbox: Used to create a sticky, flexible navigation bar.
+
+CSS Grid: Utilized for the main content area to align the Task Manager and Contact Form side-by-side.
+
+Media Queries: Added a breakpoint at 850px to stack content vertically, ensuring a mobile-friendly experience.
+
+4. Dynamic To-Do List
+Developed a task manager using JavaScript DOM manipulation.
+
+Create: Users can dynamically add new tasks to the list.
+
+Delete: Each task includes a "Trash" icon that removes the specific element from the DOM when clicked.
+
+🛠️ Technology Stack
+HTML5: Semantic structure.
+
+CSS3: Custom styling, Grid, Flexbox, and Glassmorphism effects.
+
+JavaScript (ES6+): Functional logic for validation and DOM updates.
+
+FontAwesome: Iconography.
+
+Formspree: Backend email handling.
